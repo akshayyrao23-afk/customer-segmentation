@@ -30,4 +30,4 @@ Segment rules are my own choices, and the actions are untested.
 1. Save the file as `data/Online Retail.xlsx`
 2. `pip install pandas openpyxl`
 3. `python rfm.py`
-4. Open `Customer-Segmentation.pbix`
+4. Open `Customer Segmentation.pbix`
